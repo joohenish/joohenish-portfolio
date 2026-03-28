@@ -1,0 +1,353 @@
+:root {
+    --my-custom-font: 'Oswald', sans-serif;
+}
+body {
+  background: radial-gradient(
+        circle at right,
+        #6d28d9,
+        #1a0b2e 40%,
+        #0b0215 80%
+    );
+    min-height: 100vh;
+}
+.navbar{
+      background: rgba(255, 255, 255, 0.1); /* شفاف */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  
+}
+.navbar-brand{
+    color: #e9d5ff;
+    font-family: var(--my-custom-font);
+}
+.nav-link{
+    color: #a855f7
+}
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+.img-logo{
+    width: 450px;
+    border: 5px solid rgba(168, 85, 247, 0.8); 
+    border-radius: 50%; 
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.7); /* ظل أسود فقط */
+}
+
+
+.img-logo:hover{
+    transform: scale(1.1);
+}
+
+/* Container Intro */
+.intro {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px;
+    margin: 50px auto 80px auto;
+    background: rgba(168, 85, 247, 0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 0 15px rgba(255, 255, 255, 0.05);
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Text Section */
+.text {
+    flex: 1;
+}
+
+/* Main Heading */
+.welcomed {
+    color: #a855f7;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Subtext */
+.auto-type {
+    color: #e9d5ff;
+    font-weight: 700;
+    font-size: 1.3rem;
+    text-shadow:
+        0 0 5px #a855f7,
+        0 0 10px #9333ea,
+        0 0 20px #7e22ce;
+}
+
+/* Logo */
+.img-logo {
+    width: 400px;
+    max-width: 40%;
+    border-radius: 50%;
+    border: 5px solid rgba(168, 85, 247, 0.8);
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+.img-logo:hover {
+    transform: scale(1.1);
+}
+
+/* Float Animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .img-logo {
+        width: 250px;
+        max-width: 80%;
+        margin: 20px 0 0 0;
+    }
+
+    .welcomed {
+        font-size: 2.5rem;
+    }
+
+    .auto-type {
+        font-size: 1.1rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .intro {
+        padding: 15px;
+    }
+
+    .img-logo {
+        width: 180px;
+        max-width: 70%;
+        margin: 15px 0 0 0;
+    }
+
+    .welcomed {
+        font-size: 2rem;
+    }
+
+    .auto-type {
+        font-size: 1rem;
+    }
+}
+.about,
+.skills,
+.conatactus
+{
+    background: rgba(168, 85, 247, 0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+}
+.guide{
+    background: rgba(255, 255, 255, 0.1); /* شفاف */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    display: flex;
+    justify-content: center; /* توسيط أفقي */
+    align-items: center;     /* توسيط رأسي */
+    color: #7e22ce;
+    margin-top: 10px;
+}
+.p{
+    color: #e9d5ff;
+    font-weight: bold;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    background: rgba(255, 255, 255, 0.1); /* شفاف */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  margin-top: 30px;
+  margin-left: 30px;
+  margin-right: 30px;
+  padding: 10px;
+}
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* الكارت */
+.skill-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #111;
+    transition: 0.4s ease;
+    justify-content: center;
+    justify-items: center;
+}
+
+/* الصورة */
+.skill-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: white;
+    padding: 30px;
+    transition: 0.4s ease;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.4s ease;
+    color: white;
+    text-align: center;
+}
+
+/* Hover */
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-card:hover img {
+    transform: scale(1.05);
+}
+
+.skill-card:hover .overlay {
+    opacity: 1;
+}
+.contact-container{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card{
+  width: 250px;
+  padding: 20px;
+  background:#141428;
+  border-radius:12px;
+  box-shadow:0 0 20px rgba(138,43,226,0.4);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 30px rgba(168,85,247,0.9);
+}
+
+.card h3{
+  margin-bottom:15px;
+  color:#c084fc;
+}
+
+.card p{
+  margin:10px 0;
+  color:#d1d5db;
+}
+
+.card a{
+  color:#c084fc;
+  text-decoration:none;
+}
+
+.card i{
+  margin-right:8px;
+  color:#a855f7;
+}
+
+.social{
+  margin-top:15px;
+}
+
+.social a{
+  font-size:20px;
+  margin:0 10px;
+  color:#d1d5db;
+  transition:.3s;
+}
+
+.social a:hover{
+  color:#c084fc;
+}
+
+@media (max-width: 768px){
+  .guide{
+    font-size: 36px;
+    padding: 15px 30px;
+  }
+  
+  .contact-text{
+    max-width: 90%;
+    font-size: 16px;
+  }
+
+  .card{
+    width: 220px;
+  }
+
+  .social a{
+    font-size: 18px;
+  }
+}
+
+/* شاشات موبايل صغيرة */
+@media (max-width: 480px){
+  .guide{
+    font-size: 28px;
+    padding: 10px 20px;
+  }
+
+  .contact-text{
+    font-size: 14px;
+  }
+
+  .card{
+    width: 90%;
+    padding: 15px;
+  }
+
+  .social a{
+    font-size: 16px;
+    margin: 0 8px;
+  }
+}
